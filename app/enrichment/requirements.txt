@@ -1,6 +1,6 @@
 #### Any version change made here should also be made and tested for the webapp backend and function apps in /functions and /app/backend
 --extra-index-url https://download.pytorch.org/whl/cpu
-azure-core==1.31.0
+azure-core==1.38.0
 azure-cosmos==4.7.0
 azure-storage-blob==12.23.0
 azure-storage-queue==12.12.0
